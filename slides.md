@@ -255,9 +255,9 @@ level: 2
 
 Inżynierowie deklarują, że odnotowują wzrost swojej produktywności w zadaniach niezwiązanych z kodowaniem [^atlassian]
 
-- 🔎 **30-40%** - wyszukiwanie informacji
-- 📝 **15-25%** - testowanie
-- 🧑‍💻 **15-20%** - tworzenie dokumentacji
+- 🔎 wyszukiwanie informacji
+- 🧑‍💻 testowanie
+- 📝 tworzenie dokumentacji
   
 [^atlassian]: (https://www.atlassian.com/teams/software-development/state-of-developer-experience-2025)
 ---
